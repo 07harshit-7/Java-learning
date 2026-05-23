@@ -21,7 +21,6 @@ public class day1 {
         // System.out.println("Is a student: " + isStudent);
         // System.out.println("CGPA: " + cgpa);
 
-        
         //Assignment Day 1
         String name = "Java";
         int hours = 3;
@@ -37,3 +36,15 @@ public class day1 {
 
     }
 }
+
+// github push ----->
+// // git init
+// git add .
+
+// git commit -m "First commit"
+
+// git branch -M main
+
+// git remote add origin https://github.com/07harshit-7/my-first-project.git
+
+// git push -u origin main
